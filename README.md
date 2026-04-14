@@ -115,3 +115,24 @@ superpowers-marketplace/
 Marketplace metadata: MIT License
 
 Individual plugins: See respective plugin licenses
+
+---
+
+### LinkedIn Skills
+
+**Description:** 10 LinkedIn marketing skills: viral hook formulas (19.64x verified multiplier), comment drafting with 7 templates, pre-publish algorithm audit, AI-tell humanizer, hook extractor, content planner, thread engagement, profile optimizer, and employee advocacy.
+
+**Categories:** Marketing, LinkedIn, Content, Social Media
+
+**Install:**
+```bash
+/plugin install linkedin-skills@superpowers-marketplace
+```
+
+**What you get:**
+- 10 ready-to-use LinkedIn marketing skills
+- URL parser for LinkedIn's activity/share/ugcPost formats
+- Optional Publora API integration for auto-posting (free tier)
+- 2026 algorithm heuristics, hook formulas, industry benchmarks
+
+**Repository:** https://github.com/sergebulaev/linkedin-skills
